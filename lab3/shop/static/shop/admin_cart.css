@@ -1,0 +1,8 @@
+tr:has(.cart-inactive) {
+    background-color: #483131 !important;
+}
+
+.cart-inactive {
+    color: #9b1c1c;
+    font-weight: 600;
+}
